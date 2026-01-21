@@ -34,10 +34,12 @@ def load_data(excel_path: str, limit=1) -> list[Document]:
     documents = []
     
     for idx, row in df.iterrows():
+        # TODO : Rubah sesuai kebutuhan
         content = str(row.get('Resume_str', ''))
         if not content.strip():
             continue
 
+        # TODO : Rubah sesuai kebutuhan
         doc = Document(
             page_content=content,
             metadata={
